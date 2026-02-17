@@ -1,0 +1,9 @@
+Aircraft 23 is created. Ready to take off.
+Aircraft 23 is created. Ready to take off.
+Aircraft 23 is TAXING
+Aircraft 23 is TAKING_OFF
+Aircraft 23 is ASCENDING
+Aircraft 23 is ASCENDING
+Aircraft 23 is ASCENDING
+Aircraft 23 is ASCENDING
+Aircraft 23 is ASCENDING

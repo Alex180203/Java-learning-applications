@@ -1,0 +1,24 @@
+Aircraft 12 is created. Ready to take off.
+Aircraft 12 is created. Ready to take off.
+Aircraft 12 is created. Ready to take off.
+Aircraft 12 is created. Ready to take off.
+Aircraft 12 is TAXING
+Aircraft 12 is TAKING_OFF
+Aircraft 12 is ASCENDING
+Aircraft 12 is ASCENDING
+Aircraft 12 is ASCENDING
+Aircraft 12 is ASCENDING
+Aircraft 12 is ASCENDING
+Aircraft 12 is CRUISING
+Aircraft 12 is created. Ready to take off.
+Aircraft 12 is created. Ready to take off.
+Aircraft 12 is TAXING
+Aircraft 12 is TAKING_OFF
+Aircraft 12 is ASCENDING
+Aircraft 12 is ASCENDING
+Aircraft 12 is CRUISING
+Aircraft 12 is DESCENDING
+Aircraft 12 is DESCENDING
+Aircraft 12 is LANDED
+Aircraft 12 is created. Ready to take off.
+Aircraft 12 is created. Ready to take off.

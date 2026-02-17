@@ -1,0 +1,59 @@
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is TAXING
+Aircraft 13 is TAKING_OFF
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is CRUISING
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is TAXING
+Aircraft 13 is TAKING_OFF
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is CRUISING
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is TAXING
+Aircraft 13 is TAKING_OFF
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is CRUISING
+Aircraft 13 is DESCENDING
+Aircraft 13 is LANDED
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is TAXING
+Aircraft 13 is TAKING_OFF
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is CRUISING
+Aircraft 13 is DESCENDING
+Aircraft 13 is DESCENDING
+Aircraft 13 is LANDED
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is TAXING
+Aircraft 13 is TAKING_OFF
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is CRUISING
+Aircraft 13 is DESCENDING
+Aircraft 13 is DESCENDING
+Aircraft 13 is LANDED
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is created. Ready to take off.
+Aircraft 13 is TAXING
+Aircraft 13 is TAKING_OFF
+Aircraft 13 is ASCENDING
+Aircraft 13 is ASCENDING
+Aircraft 13 is CRUISING
+Aircraft 13 is DESCENDING
+Aircraft 13 is DESCENDING
+Aircraft 13 is LANDED

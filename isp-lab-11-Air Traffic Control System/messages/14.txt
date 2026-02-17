@@ -1,0 +1,24 @@
+Aircraft 14 is created. Ready to take off.
+Aircraft 14 is created. Ready to take off.
+Aircraft 14 is TAXING
+Aircraft 14 is TAKING_OFF
+Aircraft 14 is ASCENDING
+Aircraft 14 is ASCENDING
+Aircraft 14 is CRUISING
+Aircraft 14 is DESCENDING
+Aircraft 14 is DESCENDING
+Aircraft 14 is LANDED
+Aircraft 14 is created. Ready to take off.
+Aircraft 14 is created. Ready to take off.
+Aircraft 14 is TAXING
+Aircraft 14 is TAKING_OFF
+Aircraft 14 is ASCENDING
+Aircraft 14 is ASCENDING
+Aircraft 14 is ASCENDING
+Aircraft 14 is ASCENDING
+Aircraft 14 is CRUISING
+Aircraft 14 is DESCENDING
+Aircraft 14 is DESCENDING
+Aircraft 14 is DESCENDING
+Aircraft 14 is DESCENDING
+Aircraft 14 is LANDED

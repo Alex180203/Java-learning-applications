@@ -1,0 +1,8 @@
+Aircraft 77777 is created. Ready to take off.
+Aircraft 77777 is created. Ready to take off.
+Aircraft 77777 is TAXING
+Aircraft 77777 is TAKING_OFF
+Aircraft 77777 is ASCENDING
+Aircraft 77777 is ASCENDING
+Aircraft 77777 is ASCENDING
+Aircraft 77777 is ASCENDING

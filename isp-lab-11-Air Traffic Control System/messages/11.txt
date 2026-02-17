@@ -1,0 +1,20 @@
+Aircraft 11 is created. Ready to take off.
+Aircraft 11 is created. Ready to take off.
+Aircraft 11 is TAXING
+Aircraft 11 is TAKING_OFF
+Aircraft 11 is ASCENDING
+Aircraft 11 is ASCENDING
+Aircraft 11 is ASCENDING
+Aircraft 11 is ASCENDING
+Aircraft 11 is ASCENDING
+Aircraft 11 is CRUISING
+Aircraft 11 is created. Ready to take off.
+Aircraft 11 is created. Ready to take off.
+Aircraft 11 is TAXING
+Aircraft 11 is TAKING_OFF
+Aircraft 11 is ASCENDING
+Aircraft 11 is CRUISING
+Aircraft 11 is DESCENDING
+Aircraft 11 is LANDED
+Aircraft 11 is created. Ready to take off.
+Aircraft 11 is created. Ready to take off.
